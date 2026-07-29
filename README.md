@@ -20,3 +20,14 @@
 6. Route Filtering
 7. Traffic Engineering
 8. Enterprise Design Best Practices
+
+## High Availability Topics
+
+- HSRP
+- VRRP
+- GLBP
+- Route Redundancy
+- Gateway Failover
+- Route Summarization
+- Route Redistribution
+- Routing Best Practices
