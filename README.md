@@ -31,3 +31,12 @@
 - Route Summarization
 - Route Redistribution
 - Routing Best Practices
+
+## High Availability and Fast Convergence
+
+- HSRP Gateway Redundancy
+- BFD Fast Failure Detection
+- BGP Fast Convergence
+- OSPF Convergence
+- EtherChannel and LACP
+- Redundant Network Paths
